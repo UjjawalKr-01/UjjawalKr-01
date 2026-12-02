@@ -128,6 +128,17 @@ I'm particularly interested in understanding software beyond the application lay
 </p>
 
 
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=UjjawalKr-01&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+
+
 ---
 
 ## 🤝 Connect With Me
